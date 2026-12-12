@@ -17,6 +17,12 @@
    "roster_plan": "A07",
    "feed_plan": "A02",
    "date": "2026-12-03"
+  },
+  {
+   "unit": "2010",
+   "roster_plan": "C02",
+   "feed_plan": "C01",
+   "date": "2026-12-12"
   }
  ]
 }
