@@ -15474,6 +15474,108 @@
           "lease_term": "18 Months"
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "source": "api",
+      "units": [
+        {
+          "unit": "1007",
+          "floor": 10,
+          "stack": "07",
+          "plan": "B03",
+          "beds": 2,
+          "sqft": 1039,
+          "price": 3010,
+          "total_price": 3090,
+          "available_on": "2026-12-30",
+          "lease_term": "18 Months"
+        },
+        {
+          "unit": "1107",
+          "floor": 11,
+          "stack": "07",
+          "plan": "B03",
+          "beds": 2,
+          "sqft": 1039,
+          "price": 3010,
+          "total_price": 3090,
+          "available_on": "2027-01-22",
+          "lease_term": "18 Months"
+        },
+        {
+          "unit": "1322",
+          "floor": 13,
+          "stack": "22",
+          "plan": "B01",
+          "beds": 2,
+          "sqft": 1066,
+          "price": 3127,
+          "total_price": 3207,
+          "available_on": "2027-01-10",
+          "lease_term": "18 Months"
+        },
+        {
+          "unit": "1610",
+          "floor": 16,
+          "stack": "10",
+          "plan": "U03",
+          "beds": 1,
+          "sqft": 638,
+          "price": 1786,
+          "total_price": 1866,
+          "available_on": "2026-12-15",
+          "lease_term": "15 Months"
+        },
+        {
+          "unit": "1613",
+          "floor": 16,
+          "stack": "13",
+          "plan": "U02",
+          "beds": 1,
+          "sqft": 618,
+          "price": 1831,
+          "total_price": 1911,
+          "available_on": "2026-12-15",
+          "lease_term": "15 Months"
+        },
+        {
+          "unit": "1718",
+          "floor": 17,
+          "stack": "18",
+          "plan": "U03",
+          "beds": 1,
+          "sqft": 638,
+          "price": 1853,
+          "total_price": 1933,
+          "available_on": "2026-12-29",
+          "lease_term": "18 Months"
+        },
+        {
+          "unit": "1801",
+          "floor": 18,
+          "stack": "01",
+          "plan": "A02",
+          "beds": 1,
+          "sqft": 761,
+          "price": 2307,
+          "total_price": 2387,
+          "available_on": "2027-02-17",
+          "lease_term": "18 Months"
+        },
+        {
+          "unit": "1903",
+          "floor": 19,
+          "stack": "03",
+          "plan": "A04",
+          "beds": 1,
+          "sqft": 759,
+          "price": 2342,
+          "total_price": 2422,
+          "available_on": "2027-02-12",
+          "lease_term": "18 Months"
+        }
+      ]
     }
   ]
 }
