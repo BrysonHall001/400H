@@ -16116,6 +16116,168 @@
           "lease_term": "18 Months"
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "source": "api",
+      "units": [
+        {
+          "unit": "1007",
+          "floor": 10,
+          "stack": "07",
+          "plan": "B03",
+          "beds": 2,
+          "sqft": 1039,
+          "price": 3010,
+          "total_price": 3090,
+          "available_on": "2026-12-30",
+          "lease_term": "18 Months"
+        },
+        {
+          "unit": "1018",
+          "floor": 10,
+          "stack": "18",
+          "plan": "U03",
+          "beds": 1,
+          "sqft": 638,
+          "price": 1578,
+          "total_price": 1658,
+          "available_on": "2026-12-21",
+          "lease_term": "15 Months"
+        },
+        {
+          "unit": "1023",
+          "floor": 10,
+          "stack": "23",
+          "plan": "U01",
+          "beds": 1,
+          "sqft": 746,
+          "price": 1761,
+          "total_price": 1841,
+          "available_on": "2027-03-05",
+          "lease_term": "18 Months"
+        },
+        {
+          "unit": "1107",
+          "floor": 11,
+          "stack": "07",
+          "plan": "B03",
+          "beds": 2,
+          "sqft": 1039,
+          "price": 3010,
+          "total_price": 3090,
+          "available_on": "2027-01-22",
+          "lease_term": "18 Months"
+        },
+        {
+          "unit": "1322",
+          "floor": 13,
+          "stack": "22",
+          "plan": "B01",
+          "beds": 2,
+          "sqft": 1066,
+          "price": 3200,
+          "total_price": 3280,
+          "available_on": "2027-01-10",
+          "lease_term": "18 Months"
+        },
+        {
+          "unit": "1405",
+          "floor": 14,
+          "stack": "05",
+          "plan": "B02",
+          "beds": 2,
+          "sqft": 997,
+          "price": 2553,
+          "total_price": 2633,
+          "available_on": "2027-02-24",
+          "lease_term": "17 Months"
+        },
+        {
+          "unit": "1610",
+          "floor": 16,
+          "stack": "10",
+          "plan": "U03",
+          "beds": 1,
+          "sqft": 638,
+          "price": 1789,
+          "total_price": 1869,
+          "available_on": "2026-12-21",
+          "lease_term": "15 Months"
+        },
+        {
+          "unit": "1613",
+          "floor": 16,
+          "stack": "13",
+          "plan": "U02",
+          "beds": 1,
+          "sqft": 618,
+          "price": 1834,
+          "total_price": 1914,
+          "available_on": "2026-12-21",
+          "lease_term": "15 Months"
+        },
+        {
+          "unit": "1616",
+          "floor": 16,
+          "stack": "16",
+          "plan": "S01",
+          "beds": 0,
+          "sqft": 566,
+          "price": 1793,
+          "total_price": 1873,
+          "available_on": "2027-03-25",
+          "lease_term": "18 Months"
+        },
+        {
+          "unit": "1718",
+          "floor": 17,
+          "stack": "18",
+          "plan": "U03",
+          "beds": 1,
+          "sqft": 638,
+          "price": 1854,
+          "total_price": 1934,
+          "available_on": "2026-12-29",
+          "lease_term": "15 Months"
+        },
+        {
+          "unit": "1801",
+          "floor": 18,
+          "stack": "01",
+          "plan": "A02",
+          "beds": 1,
+          "sqft": 761,
+          "price": 2307,
+          "total_price": 2387,
+          "available_on": "2027-02-17",
+          "lease_term": "18 Months"
+        },
+        {
+          "unit": "1903",
+          "floor": 19,
+          "stack": "03",
+          "plan": "A04",
+          "beds": 1,
+          "sqft": 759,
+          "price": 2342,
+          "total_price": 2422,
+          "available_on": "2027-02-12",
+          "lease_term": "18 Months"
+        },
+        {
+          "unit": "1910",
+          "floor": 19,
+          "stack": "10",
+          "plan": "C01",
+          "beds": 2,
+          "sqft": 1391,
+          "price": 3786,
+          "total_price": 3866,
+          "available_on": "2027-01-25",
+          "lease_term": "18 Months"
+        }
+      ]
     }
   ]
 }
