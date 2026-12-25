@@ -16071,6 +16071,171 @@
       "date": "2026-12-24",
       "plan": "U04",
       "status": "contact"
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "A01",
+      "status": "contact"
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "A02",
+      "status": "priced",
+      "total_min": 2367,
+      "total_max": 2367,
+      "units_left": 1,
+      "term_months": 18,
+      "base_min": 2287,
+      "base_max": 2287
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "A03",
+      "status": "contact"
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "A04",
+      "status": "priced",
+      "total_min": 2402,
+      "total_max": 2402,
+      "units_left": 1,
+      "term_months": 18,
+      "base_min": 2322,
+      "base_max": 2322
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "A05",
+      "status": "contact"
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "A06",
+      "status": "contact"
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "A07",
+      "status": "contact"
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "A08",
+      "status": "contact"
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "B01",
+      "status": "priced",
+      "total_min": 3280,
+      "total_max": 3280,
+      "units_left": 1,
+      "term_months": 18,
+      "base_min": 3200,
+      "base_max": 3200
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "B02",
+      "status": "priced",
+      "total_min": 2588,
+      "total_max": 2588,
+      "units_left": 1,
+      "term_months": 17,
+      "base_min": 2508,
+      "base_max": 2508
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "B03",
+      "status": "priced",
+      "total_min": 3090,
+      "total_max": 3090,
+      "units_left": 2,
+      "term_months": 18,
+      "base_min": 3010,
+      "base_max": 3010
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "B04",
+      "status": "priced",
+      "total_min": 3280,
+      "total_max": 3280,
+      "units_left": 1,
+      "term_months": 17,
+      "base_min": 3200,
+      "base_max": 3200
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "B05",
+      "status": "contact"
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "B06",
+      "status": "contact"
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "C01",
+      "status": "contact"
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "C02",
+      "status": "contact"
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "S01",
+      "status": "priced",
+      "total_min": 1873,
+      "total_max": 1873,
+      "units_left": 1,
+      "term_months": 18,
+      "base_min": 1793,
+      "base_max": 1793
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "U01",
+      "status": "priced",
+      "total_min": 1789,
+      "total_max": 1789,
+      "units_left": 1,
+      "term_months": 18,
+      "base_min": 1709,
+      "base_max": 1709
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "U02",
+      "status": "priced",
+      "total_min": 1862,
+      "total_max": 1862,
+      "units_left": 1,
+      "term_months": 15,
+      "base_min": 1782,
+      "base_max": 1782
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "U03",
+      "status": "priced",
+      "total_min": 1817,
+      "total_max": 1882,
+      "units_left": 2,
+      "term_months": 15,
+      "base_min": 1737,
+      "base_max": 1802
+    },
+    {
+      "date": "2026-12-25",
+      "plan": "U04",
+      "status": "contact"
     }
   ]
 }
